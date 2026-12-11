@@ -1,0 +1,22 @@
+2026-11-20 09:15:02 ERROR web Server crashed
+2026-11-20 09:15:03 WARNING web High memory usage
+2026-11-20 09:15:04 WARNING web Slow response
+2026-11-20 09:15:05 WARNING web High CPU
+2026-11-20 09:15:06 WARNING web Disk almost full
+2026-11-20 09:15:07 WARNING web Retrying request
+2026-11-20 09:15:08 ERROR web Database connection failed
+2026-11-20 09:16:01 WARNING db Slow query
+2026-11-20 09:16:02 WARNING db Connection pool low
+2026-11-20 09:16:03 WARNING db Replication lag
+2026-11-20 09:16:04 ERROR db Query timeout
+2026-11-20 09:16:05 ERROR db Disk failure
+2026-11-20 09:17:01 WARNING auth Failed login attempt
+2026-11-20 09:17:02 WARNING auth Token expired
+2026-11-20 09:17:03 ERROR auth Invalid credentials
+2026-11-20 09:18:01 WARNING payments Payment retry
+2026-11-20 09:18:02 ERROR payments Connection timed out
+2026-11-20 09:19:01 INFO web Request completed
+2026-11-20 09:19:02 INFO db Backup completed
+2026-11-20 09:19:03 INFO auth User logged in
+### log rotated ###
+bad line here
